@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deploymaxxing"
+  short_description: "Ship each real change as a bounded Vercel preview"
+  default_prompt: "Use Deploymaxxing for a preview-only shipping session. Confirm the project and deployment budget first."
